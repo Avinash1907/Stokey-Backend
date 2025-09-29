@@ -23,6 +23,7 @@ public class Reward {
     private Instant timestamp;
 
 
+
     public User getUser() { return user; }
     public void setUser(User user) { this.user = user; }
     public String getStockSymbol() { return stockSymbol; }

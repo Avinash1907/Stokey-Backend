@@ -1,0 +1,169 @@
+{
+	"info": {
+		"_postman_id": "1b2d305e-21e8-4b2a-83b7-559c3f693196",
+		"name": "StockyApplication",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "40982403",
+		"_collection_link": "https://api555-3168.postman.co/workspace/housemanagement~f68bc684-e011-491a-989c-dd8db9c41c53/collection/40982403-1b2d305e-21e8-4b2a-83b7-559c3f693196?action=share&source=collection_link&creator=40982403"
+	},
+	"item": [
+		{
+			"name": "Rewards",
+			"item": [
+				{
+					"name": "GetAllRewards",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/reward/",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"reward",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "AddReward",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"userId\":\"f4d7c9aa-e86e-41d3-b4fc-b3fdb0efc58b\",\r\n  \"stockSymbol\":\"RELIANCE\",\r\n  \"quantity\":5.25,\r\n  \"timestamp\":\"2025-09-17T15:45:00Z\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/reward",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"reward"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "RewardsByUserId",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"userId\":\"f4d7c9aa-e86e-41d3-b4fc-b3fdb0efc58b\",\r\n  \"stockSymbol\":\"RELIANCE\",\r\n  \"quantity\":5.25,\r\n  \"timestamp\":\"2025-09-17T15:45:00Z\"\r\n}\r\n"
+						},
+						"url": {
+							"raw": "http://localhost:8080/today-stocks/f7b84613-f803-4083-b4cb-29d13ac2a4b3",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"today-stocks",
+								"f7b84613-f803-4083-b4cb-29d13ac2a4b3"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "today-stocksByUserId",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080//today-stocks/f7b84613-f803-4083-b4cb-29d13ac2a4b3",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"",
+								"today-stocks",
+								"f7b84613-f803-4083-b4cb-29d13ac2a4b3"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "historical-inrByUserId",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "statsByUserId",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "portfolioByUserId",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "User",
+			"item": [
+				{
+					"name": "AddUser",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "\r\n\r\n{\r\n  \"name\":\"Avinash Jadhav\",\r\n  \"email\":\"avi@example.com\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/users",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"users"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
